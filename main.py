@@ -1,3 +1,4 @@
+import utils.http_session
 import utils.transport
 import utils.session
 import requests
@@ -5,6 +6,11 @@ import pyfiglet
 import json 
 import colorama
 from colorama import Fore, Style
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 def find_sub_domains(domain):
     found_sub_domains = []
 
